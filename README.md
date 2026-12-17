@@ -11,12 +11,14 @@ Siguiendo las buenas prácticas de control de versiones, el código fuente de ca
 
 ## Estructura de Navegación
 
-Las carpetas de este repositorio están organizedas utilizando la siguiente nomenclatura exacta: `Año - Periodo - Nombre de la Materia`
+Las carpetas de este repositorio están organizadas utilizando la siguiente nomenclatura exacta: `Año - Periodo - Nombre de la Materia`
 
 Actualmente, el repositorio cuenta con la siguiente estructura de materias:
 * 📁 2025 - 2 - Estructura de datos
 * 📁 2026 - 1 - Lenguajes de Programación
 * 📁 2026 - Ext - Base de Datos II
+* 📁 2026 - 2 - Desarrollo De Aplicaciones Web
+* 📁 2026 - 2 - Sistemas Operativos
 
 Dentro de cada carpeta de materia encontrarás un archivo README.md que lista los proyectos desarrollados en esa asignatura, junto con los enlaces directos a sus repositorios oficiales.
 
