@@ -7,7 +7,7 @@ Aquí encontrarás los escenarios de concurrencia del curso y su demostración i
 ## Proyectos del Curso
 
 1. **ParkLab · Estacionamiento Inteligente**
-   * **Descripción** — Simulación de dos vehículos que intentan ocupar el mismo puesto. Cuatro escenarios muestran cómo se produce una condición de carrera y cómo un mutex evita la doble asignación.
+   * **Descripción** — ¿Qué pasa si dos vehículos ven libre el último puesto al mismo tiempo? En ParkLab, cada vehículo representa un hilo de ejecución. La simulación compara cuatro escenarios para mostrar cómo una condición de carrera puede provocar sobrecupo o una doble asignación. Un mutex evita ambos errores al permitir que solo un hilo a la vez consulte y reserve el puesto.
    * **Estado** — Simulaciones en Python y demostración web disponibles
    * **Repositorio Oficial** — [-Proyectos-Proyecto_Estacionamiento_Inteligente](https://github.com/XACP2806/-Proyectos-Proyecto_Estacionamiento_Inteligente)
 
